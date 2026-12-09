@@ -1,5 +1,14 @@
 {
- "dedicacoes": [],
+ "dedicacoes": [
+  {
+   "tipo": "leiluiNishmat",
+   "nome": "עזרא בן ויקטוריה ז״ל",
+   "inicio": "2026-12-09",
+   "fim": "2027-01-09",
+   "escopo": "app",
+   "alvo": null
+  }
+ ],
  "pessoas": [
   {
    "blocos": [
@@ -13,6 +22,45 @@
    "escopo": "app",
    "alvo": null,
    "idioma": "pt"
+  },
+  {
+   "blocos": [
+    {
+     "tipo": "leiluiNishmat",
+     "nome": "עזרא בן ויקטוריה ז״ל"
+    }
+   ],
+   "inicio": "2026-12-09",
+   "fim": "2027-01-09",
+   "escopo": "app",
+   "alvo": null,
+   "idioma": "en"
+  },
+  {
+   "blocos": [
+    {
+     "tipo": "leiluiNishmat",
+     "nome": "עזרא בן ויקטוריה ז״ל"
+    }
+   ],
+   "inicio": "2026-12-09",
+   "fim": "2027-01-09",
+   "escopo": "app",
+   "alvo": null,
+   "idioma": "es"
+  },
+  {
+   "blocos": [
+    {
+     "tipo": "leiluiNishmat",
+     "nome": "עזרא בן ויקטוריה ז״ל"
+    }
+   ],
+   "inicio": "2026-12-09",
+   "fim": "2027-01-09",
+   "escopo": "app",
+   "alvo": null,
+   "idioma": "he"
   }
  ]
 }

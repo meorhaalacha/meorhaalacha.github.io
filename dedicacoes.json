@@ -1,4 +1,18 @@
 {
  "dedicacoes": [],
- "pessoas": []
+ "pessoas": [
+  {
+   "blocos": [
+    {
+     "tipo": "leiluiNishmat",
+     "nome": "עזרא בן ויקטוריה ז״ל"
+    }
+   ],
+   "inicio": "2026-12-09",
+   "fim": "2027-01-09",
+   "escopo": "app",
+   "alvo": null,
+   "idioma": "pt"
+  }
+ ]
 }
